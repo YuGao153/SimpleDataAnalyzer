@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Analysis - Simple Data Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Simple Data Analyzer</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/data">Data</a>
+        <a href="/analysis">Analysis</a>
+    </nav>
+
+    <div class="container">
+        <h2>Student Performance Summary</h2>
+
+        <p>Total Students: {{ summary.total_students }}</p>
+        <p>Average Overall Score: {{ summary.average_score }}</p>
+        <p>Average Attendance: {{ summary.average_attendance }}%</p>
+        <p>Highest Overall Score: {{ summary.highest_score }}</p>
+        <p>Lowest Overall Score: {{ summary.lowest_score }}</p>
+
+        <h3>Average Performance by Program</h3>
+
+        <div class="chart-box">
+            <img
+                src="{{ url_for('static', filename=chart_file) }}"
+                alt="Average Performance by Program"
+                style="width: 100%; height: auto;"
+            >
+        </div>
+    <h3>Grade Distribution</h3>
+
+    <div class="chart-box">
+        <img
+            src="{{ url_for('static', filename=grade_chart_file) }}"
+            alt="Grade Distribution"
+            style="width: 100%; height: auto;"
+        >
+    </div>
+
+    <h3>Study Hours vs. Overall Score</h3>
+
+    <div class="chart-box">
+        <img
+            src="{{ url_for('static', filename=study_chart_file) }}"
+            alt="Study Hours vs. Overall Score"
+            style="width: 100%; height: auto;"
+        >
+    </div>
+
+    </div>
+
+</body>
+</html>

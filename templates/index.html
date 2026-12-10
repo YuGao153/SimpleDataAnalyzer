@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Data Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <h1>Simple Data Analyzer</h1>
+
+    <nav>
+        <a href="/">Home</a>
+        <a href="/data">Data</a>
+        <a href="/analysis">Analysis</a>
+    </nav>
+
+    <div class="container">
+        <h2>Welcome</h2>
+
+        <p>
+            Simple Data Analyzer is a Python web application
+            for viewing and analyzing student performance data.
+        </p>
+
+        <p>
+            Use the Data page to search, filter, sort, and export student records.
+            The Analysis page shows summary statistics and charts based on the dataset.
+        </p>
+
+        <a class="button" href="/data">View Student Data</a>
+    </div>
+
+</body>
+</html>
